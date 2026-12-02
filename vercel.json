@@ -24,21 +24,6 @@
       "source": "/v1/:path*",
       "destination": "/",
       "permanent": true
-    },
-    {
-      "source": "/ai-ambassadors",
-      "destination": "/#ai-ambassadors",
-      "permanent": false
-    },
-    {
-      "source": "/ai-ambassadors/:case(maria|instructors|film|work|service)",
-      "destination": "/#ai-ambassadors/:case",
-      "permanent": false
-    },
-    {
-      "source": "/ai",
-      "destination": "/#ai-ambassadors",
-      "permanent": false
     }
   ],
   "headers": [
@@ -50,6 +35,12 @@
           "value": "public, max-age=86400"
         }
       ]
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/((?!api/|v1/|v2/)[^.]*)",
+      "destination": "/index.html"
     }
   ]
 }
