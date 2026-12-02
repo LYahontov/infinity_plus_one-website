@@ -24,6 +24,21 @@
       "source": "/v1/:path*",
       "destination": "/",
       "permanent": true
+    },
+    {
+      "source": "/ai-ambassadors",
+      "destination": "/#ai-ambassadors",
+      "permanent": false
+    },
+    {
+      "source": "/ai-ambassadors/:case(maria|instructors|film|work|service)",
+      "destination": "/#ai-ambassadors/:case",
+      "permanent": false
+    },
+    {
+      "source": "/ai",
+      "destination": "/#ai-ambassadors",
+      "permanent": false
     }
   ],
   "headers": [
