@@ -24,6 +24,11 @@
       "source": "/v1/:path*",
       "destination": "/",
       "permanent": true
+    },
+    {
+      "source": "/case-factory",
+      "destination": "/content-factory",
+      "permanent": true
     }
   ],
   "headers": [
